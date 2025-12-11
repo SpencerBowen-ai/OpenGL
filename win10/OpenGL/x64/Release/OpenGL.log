@@ -1,0 +1,27 @@
+﻿  Reading Qt configuration (D:/Qt5.14.2/5.14.2/msvc2017_64/bin/qmake)
+  moc opengl_widget.h
+  moc base_opengl_renderer.h
+  moc rendered_clouds.h
+  moc base_rendered_object.h
+  moc opengl_3Drenderer.h
+  moc rendered_sphere.h
+  main.cpp
+  opengl_3Drenderer.cpp
+  opengl_widget.cpp
+  rendered_clouds.cpp
+  rendered_sphere.cpp
+c:\users\administrator\desktop\opengl\envs\vcpkg-master\packages\eigen3_x64-windows\include\eigen3\eigen\src\core\arch\default\half.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 opengl_widget.cpp)
+c:\users\administrator\desktop\opengl\envs\vcpkg-master\packages\eigen3_x64-windows\include\eigen3\eigen\src\core\arch\default\bfloat16.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 opengl_widget.cpp)
+c:\users\administrator\desktop\opengl\envs\vcpkg-master\packages\eigen3_x64-windows\include\eigen3\eigen\src\core\arch\default\genericpacketmathfunctions.h(675): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 opengl_widget.cpp)
+c:\users\administrator\desktop\opengl\envs\pcl 1.9.0\include\pcl-1.9\pcl\point_traits.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 opengl_widget.cpp)
+  moc_opengl_widget.cpp
+  moc_base_opengl_renderer.cpp
+  moc_rendered_clouds.cpp
+  moc_base_rendered_object.cpp
+  moc_opengl_3Drenderer.cpp
+  moc_rendered_sphere.cpp
+c:\users\administrator\desktop\opengl\envs\vcpkg-master\packages\eigen3_x64-windows\include\eigen3\eigen\src\core\arch\default\half.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 x64\Release\moc\moc_opengl_widget.cpp)
+c:\users\administrator\desktop\opengl\envs\vcpkg-master\packages\eigen3_x64-windows\include\eigen3\eigen\src\core\arch\default\bfloat16.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 x64\Release\moc\moc_opengl_widget.cpp)
+c:\users\administrator\desktop\opengl\envs\vcpkg-master\packages\eigen3_x64-windows\include\eigen3\eigen\src\core\arch\default\genericpacketmathfunctions.h(675): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 x64\Release\moc\moc_opengl_widget.cpp)
+c:\users\administrator\desktop\opengl\envs\pcl 1.9.0\include\pcl-1.9\pcl\point_traits.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 x64\Release\moc\moc_opengl_widget.cpp)
+  OpenGL.vcxproj -> C:\Users\Administrator\Desktop\OpenGL\x64\Release\OpenGL.exe
